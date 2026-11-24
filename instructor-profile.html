@@ -52,12 +52,12 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/instructor.css">
 </head>
-<body class="instructor-body bg-[#f8fafc] h-screen w-screen flex flex-col overflow-hidden antialiased">
+<body class="instructor-body bg-[#f8fafc] min-h-screen flex flex-col antialiased">
 
   <!-- ============================================================== -->
   <!-- 1. DEDICATED PROFILE HEADER (Header Khusus Halaman Profil) -->
   <!-- ============================================================== -->
-  <header class="instructor-full-header bg-white border-b border-slate-200">
+  <header class="instructor-full-header bg-white border-b border-slate-200 sticky top-0 shrink-0 z-40">
     <div class="px-5 sm:px-8 py-3.5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
       
       <!-- Left: Back Arrow Icon (Tanpa Card) + Logo eDupu + Page Title -->
@@ -139,7 +139,7 @@
   <!-- ============================================================== -->
   <!-- 2. BODY SPLIT: SIDEBAR KHUSUS PROFIL + KONTEN BIODATA LENGKAP -->
   <!-- ============================================================== -->
-  <div class="flex-1 flex w-full overflow-hidden">
+  <div class="instructor-layout-wrapper flex-1 flex w-full min-h-[calc(100vh-64px)] sm:min-h-[calc(100vh-70px)]">
     
     <!-- ============================================================ -->
     <!-- LEFT: SIDEBAR PROFIL PENDIDIK (KIRI FULL HEIGHT) -->
@@ -209,7 +209,7 @@
     <!-- ============================================================ -->
     <!-- RIGHT: SCROLLABLE MAIN CONTENT FOR PROFILE SECTIONS -->
     <!-- ============================================================ -->
-    <main class="flex-1 h-full overflow-y-auto custom-scroll p-6 sm:p-8 space-y-6 sm:space-y-7 pb-20">
+    <main class="instructor-main-scroll flex-1 min-w-0 p-6 sm:p-8 space-y-6 sm:space-y-7 pb-32">
       
       <!-- ======================================================== -->
       <!-- TAB 1: DATA PRIBADI & KONTAK -->

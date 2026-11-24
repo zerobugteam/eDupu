@@ -58,12 +58,12 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/instructor.css">
 </head>
-<body class="instructor-body bg-[#f8fafc] h-screen w-screen flex flex-col overflow-hidden antialiased">
+<body class="instructor-body bg-[#f8fafc] min-h-screen flex flex-col antialiased">
 
   <!-- ============================================================== -->
   <!-- 1. FULL-WIDTH CLEAN NAVBAR HEADER (Dengan Pembatas Sidebar & Free Teks Judul) -->
   <!-- ============================================================== -->
-  <header class="instructor-full-header bg-white border-b border-slate-200 shrink-0 z-30">
+  <header class="instructor-full-header bg-white border-b border-slate-200 sticky top-0 shrink-0 z-40">
     <div class="flex items-center justify-between w-full h-16 sm:h-[70px]">
       
       <!-- Kiri: Brand / Logo Selebar Sidebar (280px) dengan Pembatas Vertikal Tegas -->
@@ -156,7 +156,7 @@
   <!-- ============================================================== -->
   <!-- 2. BODY SPLIT: SIDEBAR FULL HEIGHT (KIRI) + MAIN CONTENT (KANAN) -->
   <!-- ============================================================== -->
-  <div class="flex-1 flex w-full overflow-hidden">
+  <div class="instructor-layout-wrapper flex-1 flex w-full min-h-[calc(100vh-64px)] sm:min-h-[calc(100vh-70px)]">
     
     <!-- ============================================================ -->
     <!-- LEFT: SIDEBAR FULL-HEIGHT EDGE-TO-EDGE                       -->
@@ -173,7 +173,7 @@
     <!-- ============================================================ -->
     <!-- RIGHT: SCROLLABLE MAIN CONTENT (HANYA BAGIAN INI YANG DI-SCROLL) -->
     <!-- ============================================================ -->
-    <main class="flex-1 h-full overflow-y-auto custom-scroll p-4 sm:p-5 space-y-4 sm:space-y-4.5 pb-12">
+    <main id="instructor-main-content" class="instructor-main-scroll flex-1 min-w-0 p-4 sm:p-5 lg:p-6 space-y-4 sm:space-y-4.5 pb-32">
       
       <!-- ======================================================== -->
       <!-- VIEW 1: DASHBOARD UTAMA GURU -->

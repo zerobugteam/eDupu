@@ -36,15 +36,39 @@
   box-sizing: border-box;
 }
 
-html.instructor-page, body.instructor-body {
-  height: 100%;
+html, body.instructor-body {
+  min-height: 100%;
   width: 100%;
   margin: 0;
   padding: 0;
   background-color: var(--lms-body-bg);
   color: #1e293b;
   font-family: var(--font-sans);
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto !important;
+}
+
+/* ==============================================================
+   Layout Wrapper & Main Scroll (Window/Body Scroll + Sticky Sidebar)
+   ============================================================== */
+.instructor-layout-wrapper {
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: calc(100vh - 64px);
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .instructor-layout-wrapper {
+    min-height: calc(100vh - 70px);
+  }
+}
+
+.instructor-main-scroll {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 100%;
 }
 
 button, input, select, textarea {
@@ -55,33 +79,34 @@ button, input, select, textarea {
   font-family: var(--font-mono) !important;
 }
 
-@media (max-width: 1023px) {
-  html, body.instructor-body {
-    overflow-y: auto;
-    height: auto;
-  }
-}
-
 /* Custom Scrollbars */
-.custom-scroll {
+html, body {
   scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 transparent;
+  scrollbar-color: #cbd5e1 #f8fafc;
 }
 
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
 .custom-scroll::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
 }
 
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track,
 .custom-scroll::-webkit-scrollbar-track {
-  background: transparent;
+  background: #f8fafc;
 }
 
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb,
 .custom-scroll::-webkit-scrollbar-thumb {
   background: #cbd5e1;
   border-radius: 9999px;
 }
 
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover,
 .custom-scroll::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
 }
@@ -94,8 +119,9 @@ button, input, select, textarea {
   background: #ffffff;
   border-bottom: 1px solid var(--lms-border);
   flex-shrink: 0;
-  z-index: 100;
-  position: relative;
+  z-index: 40;
+  position: sticky;
+  top: 0;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
 }
 
@@ -135,11 +161,13 @@ button, input, select, textarea {
 }
 
 /* ==============================================================
-   FULL-HEIGHT SIDEBAR (Edge-to-Edge Kiri)
+   FULL-HEIGHT SIDEBAR (Edge-to-Edge Kiri - Sticky)
    ============================================================== */
 .instructor-full-sidebar {
   width: 280px;
-  height: 100%;
+  height: calc(100vh - 64px);
+  position: sticky;
+  top: 64px;
   background: var(--lms-sidebar-bg);
   border-right: 1px solid var(--lms-border);
   flex-shrink: 0;
@@ -147,6 +175,14 @@ button, input, select, textarea {
   flex-direction: column;
   justify-content: space-between;
   overflow-y: auto;
+  z-index: 30;
+}
+
+@media (min-width: 640px) {
+  .instructor-full-sidebar {
+    height: calc(100vh - 70px);
+    top: 70px;
+  }
 }
 
 .instructor-sidebar-title {
