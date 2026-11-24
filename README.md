@@ -15,7 +15,7 @@
 
 ## 🎯 Tentang Proyek Ini
 
-**eDupu** adalah inisiatif pengembangan aplikasi mobile (APK) di bidang teknologi pendidikan (*EdTech*) yang dirancang oleh **ZeroBug Team**. Aplikasi ini bertujuan untuk menyediakan platform pembelajaran yang aksesibel, interaktif, dan mudah digunakan oleh siswa, mahasiswa, maupun pembelajar mandiri.
+**eDupu** adalah inisiatif pengembangan aplikasi mobile (APK) dan desktop (Komputer) di bidang teknologi pendidikan (*EdTech*) yang dirancang oleh **ZeroBug Team**. Aplikasi ini bertujuan untuk menyediakan platform pembelajaran yang aksesibel, interaktif, dan mudah digunakan oleh siswa, mahasiswa, maupun pembelajar mandiri.
 
 Saat ini, proyek berada pada **Fase 1: Perencanaan & Desain**, yang mencakup penyusunan proposal kebutuhan dan pembuatan *mockup* antarmuka pengguna (UI/UX) untuk memvalidasi alur penggunaan sebelum masuk ke tahap pengembangan kode (*development*).
 
