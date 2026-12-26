@@ -90,7 +90,7 @@ function setupUserSession() {
   const user = (typeof getCurrentUser === 'function') ? getCurrentUser() : {
     name: 'Bagus Permadi',
     role: 'siswa',
-    roleLabel: 'Siswa • XII RPL 1',
+    roleLabel: 'Siswa • XII AKL 1',
     nisn: '0058291042',
     avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=150'
   };
@@ -165,7 +165,7 @@ function switchView(viewName) {
       breadcrumb: 'Beranda'
     },
     jadwal: {
-      title: 'Jadwal Pelajaran Kelas XII RPL 1',
+      title: 'Jadwal Pelajaran Kelas XII AKL 1',
       sub: 'Tahun Ajaran 2026/2027 Ganjil • eDupu Academy',
       breadcrumb: 'Jadwal Pelajaran'
     },
@@ -186,7 +186,7 @@ function switchView(viewName) {
     },
     nilai: {
       title: 'Nilai Raport Siswa & Capaian Belajar',
-      sub: 'Rekapitulasi Capaian Kompetensi Kurikulum Merdeka • Kelas XII RPL 1',
+      sub: 'Rekapitulasi Capaian Kompetensi Kurikulum Merdeka • Kelas XII AKL 1',
       breadcrumb: 'Nilai Raport'
     },
     modul: {
@@ -577,7 +577,7 @@ function loadQuestion(num) {
   currentQ = num;
   const q = cbtQuestions[num - 1] || {
     num: num,
-    text: `Soal Kejuruan RPL nomor ${num}: Jelaskan mekanisme validasi data pada request form dan penanganan error handling dalam siklus aplikasi web modern...`,
+    text: `Soal Kejuruan AKL nomor ${num}: Jelaskan mekanisme pencatatan jurnal penyesuaian (adjusting entries) beban dibayar di muka dan penyusunan neraca lajur dalam siklus akuntansi...`,
     options: {
       A: "Opsi jawaban A untuk evaluasi kompetensi soal nomor " + num,
       B: "Opsi jawaban B untuk evaluasi kompetensi soal nomor " + num,
@@ -812,7 +812,7 @@ function downloadJadwalPelajaran() {
     <html lang="id">
     <head>
       <meta charset="UTF-8">
-      <title>Jadwal_Pelajaran_Bagus_Permadi_XII_RPL_1_Ganjil_2026</title>
+      <title>Jadwal_Pelajaran_Bagus_Permadi_XII_AKL_1_Ganjil_2026</title>
       <style>
         @page { size: A4 portrait; margin: 15mm; }
         * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -853,7 +853,7 @@ function downloadJadwalPelajaran() {
           <td style="width: 40%;"><strong>BAGUS PERMADI</strong></td>
           <td style="width: 16%;"><strong>Kelas / Rombel</strong></td>
           <td style="width: 2%;">:</td>
-          <td style="width: 22%;">XII RPL 1</td>
+          <td style="width: 22%;">XII AKL 1</td>
         </tr>
         <tr>
           <td><strong>NISN</strong></td>
@@ -866,7 +866,7 @@ function downloadJadwalPelajaran() {
         <tr>
           <td><strong>Program Keahlian</strong></td>
           <td>:</td>
-          <td>Pengembangan Perangkat Lunak (PPLG)</td>
+          <td>Akuntansi Keuangan Lembaga (AKL)</td>
           <td><strong>Tahun Ajaran</strong></td>
           <td>:</td>
           <td>2026/2027</td>
@@ -891,81 +891,81 @@ function downloadJadwalPelajaran() {
             <td class="text-center"><strong>Senin</strong></td>
             <td class="text-center">07:00 - 09:15</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Pemrograman Web & Perangkat Bergerak</strong></td>
-            <td class="text-center">Lab Komputer RPL 1</td>
-            <td>Bpk. Hendro, S.Kom</td>
+            <td><strong>Praktikum Akuntansi Perusahaan Jasa & Dagang</strong></td>
+            <td class="text-center">Lab Komputer AKL 1</td>
+            <td>Bpk. Hendro, S.E., Ak.</td>
           </tr>
           <tr>
             <td class="text-center">2</td>
             <td class="text-center"><strong>Senin</strong></td>
             <td class="text-center">09:30 - 11:45</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Basis Data Terdistribusi & SQL Server</strong></td>
-            <td class="text-center">Lab Komputer RPL 2</td>
-            <td>Ibu Siti Rahayu, M.Pd</td>
+            <td><strong>Komputer Akuntansi (MYOB & Spreadsheet)</strong></td>
+            <td class="text-center">Lab Komputer AKL 2</td>
+            <td>Ibu Sri Wahyuni, M.Ak.</td>
           </tr>
           <tr>
             <td class="text-center">3</td>
             <td class="text-center"><strong>Selasa</strong></td>
             <td class="text-center">07:00 - 08:30</td>
             <td class="text-center">90 Menit</td>
-            <td><strong>Pemodelan Perangkat Lunak & Sistem</strong></td>
-            <td class="text-center">Ruang Teori 12</td>
-            <td>Bpk. Hendro, S.Kom</td>
+            <td><strong>Praktikum Akuntansi Lembaga / Pemerintah</strong></td>
+            <td class="text-center">Lab Mini Bank</td>
+            <td>Bpk. Hendro, S.E., Ak.</td>
           </tr>
           <tr>
             <td class="text-center">4</td>
             <td class="text-center"><strong>Selasa</strong></td>
             <td class="text-center">08:45 - 11:45</td>
             <td class="text-center">180 Menit</td>
-            <td><strong>Pemrograman Berorientasi Objek (OOP Java)</strong></td>
-            <td class="text-center">Lab Komputer RPL 1</td>
-            <td>Bpk. Rian Hidayat, S.T</td>
+            <td><strong>Administrasi Pajak & SPT Elektronik</strong></td>
+            <td class="text-center">Lab Komputer AKL 1</td>
+            <td>Bpk. Rian Hidayat, S.E.</td>
           </tr>
           <tr>
             <td class="text-center">5</td>
             <td class="text-center"><strong>Rabu</strong></td>
             <td class="text-center">07:00 - 09:15</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Administrasi Infrastruktur Jaringan & Server</strong></td>
-            <td class="text-center">Lab Jaringan TKJ</td>
-            <td>Bpk. Rian Hidayat, S.T</td>
+            <td><strong>Akuntansi Keuangan & Perbankan Syariah</strong></td>
+            <td class="text-center">Lab Mini Bank</td>
+            <td>Ibu Siti Rahayu, M.Pd.</td>
           </tr>
           <tr>
             <td class="text-center">6</td>
             <td class="text-center"><strong>Rabu</strong></td>
             <td class="text-center">09:30 - 11:45</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Bahasa Inggris Komunikasi & IT Documentation</strong></td>
-            <td class="text-center">Ruang Teori 08</td>
-            <td>Ibu Nurul Hidayati, S.Pd</td>
+            <td><strong>Bahasa Inggris Bisnis & Korespondensi</strong></td>
+            <td class="text-center">Ruang Teori AKL 1</td>
+            <td>Ibu Nurul Hidayati, S.Pd.</td>
           </tr>
           <tr>
             <td class="text-center">7</td>
             <td class="text-center"><strong>Kamis</strong></td>
             <td class="text-center">07:00 - 09:15</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Produk Kreatif & Kewirausahaan (Proyek Software)</strong></td>
-            <td class="text-center">Workshop RPL</td>
-            <td>Bpk. Tri Wahyudi, S.Kom</td>
+            <td><strong>Produk Kreatif & Kewirausahaan (Fintech)</strong></td>
+            <td class="text-center">Workshop Bisnis</td>
+            <td>Bpk. Tri Wahyudi, S.E.</td>
           </tr>
           <tr>
             <td class="text-center">8</td>
             <td class="text-center"><strong>Kamis</strong></td>
             <td class="text-center">09:30 - 11:45</td>
             <td class="text-center">135 Menit</td>
-            <td><strong>Matematika Terapan & Logika Komputasi</strong></td>
-            <td class="text-center">Ruang Teori 12</td>
-            <td>Bpk. Ahmad Fauzi, M.Si</td>
+            <td><strong>Matematika Keuangan & Statistika Terapan</strong></td>
+            <td class="text-center">Ruang Teori AKL 1</td>
+            <td>Bpk. Ahmad Fauzi, M.Si.</td>
           </tr>
           <tr>
             <td class="text-center">9</td>
             <td class="text-center"><strong>Jumat</strong></td>
             <td class="text-center">07:00 - 09:00</td>
             <td class="text-center">120 Menit</td>
-            <td><strong>Pendidikan Pancasila & Etika Profesi IT</strong></td>
-            <td class="text-center">Ruang Teori 12</td>
-            <td>Bpk. M. Shodiq, M.Ag</td>
+            <td><strong>Pendidikan Pancasila & Etika Profesi Akuntan</strong></td>
+            <td class="text-center">Ruang Teori AKL 1</td>
+            <td>Bpk. M. Shodiq, M.Ag.</td>
           </tr>
         </tbody>
       </table>
@@ -979,8 +979,8 @@ function downloadJadwalPelajaran() {
         </div>
         <div class="ttd-box">
           Indonesia, 05 November 2026<br>
-          Wali Kelas XII RPL 1<br><br><br><br>
-          <strong>Hendro, S.Kom.</strong><br>
+          Wali Kelas XII AKL 1<br><br><br><br>
+          <strong>Hendro, S.E., Ak.</strong><br>
           NIP. 19840212 200801 1 004
         </div>
         <div class="clear"></div>
@@ -1091,12 +1091,12 @@ function downloadJadwalUjian() {
           <td>0058291042</td>
           <td><strong>Kelas / Rombel</strong></td>
           <td>:</td>
-          <td>XII RPL 1</td>
+          <td>XII AKL 1</td>
         </tr>
         <tr>
           <td><strong>Program Keahlian</strong></td>
           <td>:</td>
-          <td>Pengembangan Perangkat Lunak (PPLG)</td>
+          <td>Akuntansi Keuangan Lembaga (AKL)</td>
           <td><strong>Semester / TA</strong></td>
           <td>:</td>
           <td>5 (Ganjil) / 2026-2027</td>
@@ -1121,36 +1121,36 @@ function downloadJadwalUjian() {
             <td class="text-center">10 Nov 2026</td>
             <td class="text-center"><strong>Senin</strong></td>
             <td class="text-center">07:30 - 09:00 WIB</td>
-            <td class="text-center">RPL-301</td>
-            <td><strong>Pemrograman Web & Perangkat Bergerak</strong></td>
-            <td class="text-center">Lab Komputer RPL 1</td>
+            <td class="text-center">AKL-301</td>
+            <td><strong>Praktikum Akuntansi Perusahaan Jasa & Dagang</strong></td>
+            <td class="text-center">Lab Komputer AKL 1</td>
           </tr>
           <tr>
             <td class="text-center">2</td>
             <td class="text-center">11 Nov 2026</td>
             <td class="text-center"><strong>Selasa</strong></td>
             <td class="text-center">07:30 - 09:00 WIB</td>
-            <td class="text-center">RPL-302</td>
-            <td><strong>Basis Data Terdistribusi & SQL Server</strong></td>
-            <td class="text-center">Lab Komputer RPL 2</td>
+            <td class="text-center">AKL-302</td>
+            <td><strong>Komputer Akuntansi (MYOB & Spreadsheet)</strong></td>
+            <td class="text-center">Lab Komputer AKL 2</td>
           </tr>
           <tr>
             <td class="text-center">3</td>
             <td class="text-center">12 Nov 2026</td>
             <td class="text-center"><strong>Rabu</strong></td>
             <td class="text-center">07:30 - 09:00 WIB</td>
-            <td class="text-center">RPL-303</td>
-            <td><strong>Pemodelan Perangkat Lunak & Sistem</strong></td>
-            <td class="text-center">Lab Komputer RPL 1</td>
+            <td class="text-center">AKL-303</td>
+            <td><strong>Praktikum Akuntansi Lembaga / Pemerintah</strong></td>
+            <td class="text-center">Lab Mini Bank</td>
           </tr>
           <tr>
             <td class="text-center">4</td>
             <td class="text-center">13 Nov 2026</td>
             <td class="text-center"><strong>Kamis</strong></td>
             <td class="text-center">07:30 - 09:00 WIB</td>
-            <td class="text-center">UMU-102</td>
-            <td><strong>Bahasa Inggris Komunikasi & IT</strong></td>
-            <td class="text-center">Lab Bahasa 1</td>
+            <td class="text-center">AKL-304</td>
+            <td><strong>Administrasi Pajak & Pelaporan SPT</strong></td>
+            <td class="text-center">Lab Komputer AKL 1</td>
           </tr>
           <tr>
             <td class="text-center">5</td>
@@ -1158,8 +1158,8 @@ function downloadJadwalUjian() {
             <td class="text-center"><strong>Jumat</strong></td>
             <td class="text-center">07:30 - 09:00 WIB</td>
             <td class="text-center">UMU-101</td>
-            <td><strong>Matematika Kejuruan & Algoritma</strong></td>
-            <td class="text-center">Lab Komputer RPL 1</td>
+            <td><strong>Matematika Keuangan & Statistika Terapan</strong></td>
+            <td class="text-center">Lab Komputer AKL 1</td>
           </tr>
         </tbody>
       </table>
@@ -1177,13 +1177,13 @@ function downloadJadwalUjian() {
       <div class="ttd-container">
         <div class="ttd-box-left">
           Ketua Panitia Ujian CBT<br><br><br><br>
-          <strong>Rian Hidayat, S.T.</strong><br>
+          <strong>Rian Hidayat, S.E.</strong><br>
           NIP. 19880415 201101 1 003
         </div>
         <div class="ttd-box">
           Indonesia, 05 November 2026<br>
-          Wali Kelas XII RPL 1<br><br><br><br>
-          <strong>Hendro, S.Kom.</strong><br>
+          Wali Kelas XII AKL 1<br><br><br><br>
+          <strong>Hendro, S.E., Ak.</strong><br>
           NIP. 19840212 200801 1 004
         </div>
         <div class="clear"></div>
@@ -1338,7 +1338,7 @@ function downloadNilaiRaport() {
           <td style="width: 40%;"><strong>BAGUS PERMADI</strong></td>
           <td style="width: 16%;"><strong>Kelas / Rombel</strong></td>
           <td style="width: 2%;">:</td>
-          <td style="width: 22%;">XII RPL 1</td>
+          <td style="width: 22%;">XII AKL 1</td>
         </tr>
         <tr>
           <td><strong>NISN / NIS</strong></td>
@@ -1351,7 +1351,7 @@ function downloadNilaiRaport() {
         <tr>
           <td><strong>Program Keahlian</strong></td>
           <td>:</td>
-          <td>Pengembangan Perangkat Lunak & Gim (PPLG)</td>
+          <td>Bisnis dan Manajemen</td>
           <td><strong>Tahun Pelajaran</strong></td>
           <td>:</td>
           <td>2026/2027</td>
@@ -1359,7 +1359,7 @@ function downloadNilaiRaport() {
         <tr>
           <td><strong>Konsentrasi Keahlian</strong></td>
           <td>:</td>
-          <td>Rekayasa Perangkat Lunak (RPL)</td>
+          <td>Akuntansi Keuangan Lembaga (AKL)</td>
           <td><strong>Kurikulum</strong></td>
           <td>:</td>
           <td>Kurikulum Merdeka</td>
@@ -1382,73 +1382,73 @@ function downloadNilaiRaport() {
         <tbody>
           <tr>
             <td class="text-center">1</td>
-            <td class="text-center">RPL-301</td>
-            <td><strong>Pemrograman Web & Perangkat Bergerak</strong></td>
+            <td class="text-center">AKL-301</td>
+            <td><strong>Praktikum Akuntansi Perusahaan Jasa, Dagang & Manufaktur</strong></td>
             <td class="text-center">92.0</td>
             <td class="text-center">90.0</td>
             <td class="text-center"><strong>90.8</strong></td>
             <td class="text-center"><strong>A</strong></td>
-            <td>Sangat Baik: Menguasai perancangan arsitektur backend REST API Laravel & responsif Tailwind CSS.</td>
+            <td>Sangat Baik: Menguasai jurnal penyesuaian, neraca lajur, dan penyusunan laporan keuangan komprehensif.</td>
           </tr>
           <tr>
             <td class="text-center">2</td>
-            <td class="text-center">RPL-302</td>
-            <td><strong>Basis Data Terdistribusi & SQL Server</strong></td>
+            <td class="text-center">AKL-302</td>
+            <td><strong>Komputer Akuntansi (MYOB & Spreadsheet)</strong></td>
             <td class="text-center">88.0</td>
             <td class="text-center">85.0</td>
             <td class="text-center"><strong>86.2</strong></td>
             <td class="text-center"><strong>A-</strong></td>
-            <td>Baik: Memahami optimasi query join, indexing, trigger, dan migrasi struktur tabel database.</td>
+            <td>Baik: Mahir input saldo awal, transaksi kas/bank, rekonsiliasi bank, dan backup database MYOB.</td>
           </tr>
           <tr>
             <td class="text-center">3</td>
-            <td class="text-center">RPL-303</td>
-            <td><strong>Pemodelan Perangkat Lunak & Sistem</strong></td>
+            <td class="text-center">AKL-303</td>
+            <td><strong>Praktikum Akuntansi Lembaga / Instansi Pemerintah</strong></td>
             <td class="text-center">85.0</td>
             <td class="text-center">88.0</td>
             <td class="text-center"><strong>86.8</strong></td>
             <td class="text-center"><strong>A-</strong></td>
-            <td>Baik: Mampu menyusun dokumen SRS, diagram use case, activity diagram, dan rancangan UI/UX.</td>
+            <td>Baik: Mampu menyusun laporan realisasi anggaran (LRA), jurnal standar akuntansi pemerintah (SAP).</td>
           </tr>
           <tr>
             <td class="text-center">4</td>
-            <td class="text-center">RPL-304</td>
-            <td><strong>Pemrograman Berorientasi Objek (OOP)</strong></td>
+            <td class="text-center">AKL-304</td>
+            <td><strong>Administrasi Pajak & Pelaporan SPT Elektronik</strong></td>
             <td class="text-center">90.0</td>
             <td class="text-center">92.0</td>
             <td class="text-center"><strong>91.2</strong></td>
             <td class="text-center"><strong>A</strong></td>
-            <td>Sangat Baik: Implementasi enkapsulasi, inheritance, polimorfisme, dan interface Java teruji tuntas.</td>
+            <td>Sangat Baik: Perhitungan PPh Pasal 21, PPN e-Faktur, dan e-Billing diselesaikan tanpa kesalahan.</td>
           </tr>
           <tr>
             <td class="text-center">5</td>
             <td class="text-center">UMU-101</td>
-            <td><strong>Matematika Terapan & Logika Komputasi</strong></td>
+            <td><strong>Matematika Keuangan & Statistika Terapan</strong></td>
             <td class="text-center">84.0</td>
             <td class="text-center">82.0</td>
             <td class="text-center"><strong>82.8</strong></td>
             <td class="text-center"><strong>B+</strong></td>
-            <td>Tuntas KKTP: Logika matriks, aljabar boolean, dan probabilitas algoritma diselesaikan dengan baik.</td>
+            <td>Tuntas KKTP: Perhitungan anuitas, bunga majemuk, dan depresiasi aktiva tetap diselesaikan dengan baik.</td>
           </tr>
           <tr>
             <td class="text-center">6</td>
             <td class="text-center">UMU-102</td>
-            <td><strong>Bahasa Inggris Komunikasi & IT</strong></td>
+            <td><strong>Bahasa Inggris Bisnis & Korespondensi</strong></td>
             <td class="text-center">86.0</td>
             <td class="text-center">88.0</td>
             <td class="text-center"><strong>87.2</strong></td>
             <td class="text-center"><strong>A-</strong></td>
-            <td>Baik: Mampu menyusun dokumentasi teknis, presentasi sprint aplikasi dalam bahasa Inggris aktif.</td>
+            <td>Baik: Mampu menyusun memo keuangan, korespondensi audit, dan invoice dalam bahasa Inggris profesional.</td>
           </tr>
           <tr>
             <td class="text-center">7</td>
             <td class="text-center">PKK-201</td>
-            <td><strong>Produk Kreatif & Kewirausahaan (PKK)</strong></td>
+            <td><strong>Produk Kreatif & Kewirausahaan (Fintech)</strong></td>
             <td class="text-center">94.0</td>
             <td class="text-center">90.0</td>
             <td class="text-center"><strong>91.6</strong></td>
             <td class="text-center"><strong>A</strong></td>
-            <td>Sangat Baik: Berhasil membuat prototype produk aplikasi software siap uji pasar dan proposal bisnis.</td>
+            <td>Sangat Baik: Berhasil membuat model bisnis unit mini bank sekolah dan proposal kewirausahaan jasa akuntansi.</td>
           </tr>
         </tbody>
       </table>
@@ -1466,8 +1466,8 @@ function downloadNilaiRaport() {
         </div>
         <div class="ttd-box">
           Indonesia, 05 November 2026<br>
-          Wali Kelas XII RPL 1<br><br><br><br>
-          <strong>Hendro, S.Kom.</strong><br>
+          Wali Kelas XII AKL 1<br><br><br><br>
+          <strong>Hendro, S.E., Ak.</strong><br>
           NIP. 19840212 200801 1 004
         </div>
         <div class="clear"></div>

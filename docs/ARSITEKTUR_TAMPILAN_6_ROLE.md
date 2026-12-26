@@ -9,9 +9,9 @@ Dokumen ini merupakan panduan implementasi teknis antarmuka (*User Interface / U
 
 | No | Role Akses | Pengguna Representatif | Akun Testing | Halaman Utama | Jumlah Menu |
 | :-: | :--- | :--- | :--- | :--- | :-: |
-| **1** | **Siswa** | Bagus Permadi (XII RPL 1) | `bagus` / `siswa123` | [`dashboard.html`](../dashboard.html) | **6 Menu** |
-| **2** | **Wali Kelas** | Bpk. Hendro, S.Kom. | `wali` / `wali123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **5 Menu** |
-| **3** | **Guru Mapel** | Bpk. Rian Hidayat, S.T. | `guru` / `guru123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **6 Menu** |
+| **1** | **Siswa** | Bagus Permadi (XII AKL 1) | `bagus` / `siswa123` | [`dashboard.html`](../dashboard.html) | **6 Menu** |
+| **2** | **Wali Kelas** | Bpk. Hendro, S.E., Ak. | `wali` / `wali123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **5 Menu** |
+| **3** | **Guru Mapel** | Bpk. Rian Hidayat, S.E. | `guru` / `guru123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **6 Menu** |
 | **4** | **Admin Sekolah / TU** | Ibu Siti Rahayu, S.Pd. | `admin` / `admin123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **6 Menu** |
 | **5** | **Kepala Sekolah** | Drs. H. Bambang Sutrisno | `kepsek` / `kepsek123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **4 Menu** |
 | **6** | **Super Admin** | Tim IT Administrator | `superadmin` / `superadmin123` | [`instructor-dashboard.html`](../instructor-dashboard.html) | **5 Menu** |

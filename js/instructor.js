@@ -35,7 +35,7 @@ const ROLE_NAV_CONFIGS = {
       onclick: "switchInstructorView('raport')"
     },
     menus: [
-      { id: 'dashboard', label: 'Dasbor Wali Kelas', icon: 'layout-dashboard', badge: 'XII RPL 1' },
+      { id: 'dashboard', label: 'Dasbor Wali Kelas', icon: 'layout-dashboard', badge: 'XII AKL 1' },
       { id: 'attendance', label: 'Monitoring Presensi Rombel', icon: 'map-pin', badge: '36 Siswa' },
       { id: 'grades', label: 'Leger Nilai Kelas', icon: 'clipboard-check', badge: 'Semester 5' },
       { id: 'raport', label: 'Cetak Raport Siswa', icon: 'file-text', badge: 'A4 Resmi' },
@@ -152,8 +152,8 @@ function switchInstructorView(viewId) {
       'super-cbt': 'Konfigurasi Keamanan Ujian CBT & Server Autosave',
       'super-backup': 'Pencadangan Basis Data & Log Audit Aktivitas',
       'dashboard': currentActiveRole === 'walikelas' ? 'Dasbor Pemantauan Rombel - Wali Kelas' : 'Portal Pembelajaran & Jadwal - Guru Mapel',
-      'attendance': currentActiveRole === 'kepsek' ? 'Pemantauan Presensi Real-Time Sekolah' : (currentActiveRole === 'walikelas' ? 'Pemantauan Presensi Rombel XII RPL 1' : 'Presensi Jam Pelajaran Siswa'),
-      'grades': currentActiveRole === 'walikelas' ? 'Leger Nilai Kelas XII RPL 1' : 'Input & Rekap Nilai Siswa',
+      'attendance': currentActiveRole === 'kepsek' ? 'Pemantauan Presensi Real-Time Sekolah' : (currentActiveRole === 'walikelas' ? 'Pemantauan Presensi Rombel XII AKL 1' : 'Presensi Jam Pelajaran Siswa'),
+      'grades': currentActiveRole === 'walikelas' ? 'Leger Nilai Kelas XII AKL 1' : 'Input & Rekap Nilai Siswa',
       'raport': 'Leger & Pencetakan Raport Resmi Kurikulum Merdeka',
       'konseling': 'Buku Catatan Karakter & Bimbingan Konseling Siswa',
       'cbt': 'Bank Soal & Penjadwalan Ujian Online CBT',
@@ -182,9 +182,9 @@ function initRoleContext() {
   if (!user || user.role === 'siswa' || !ROLE_NAV_CONFIGS[user.role]) {
     user = (typeof DEMO_ACCOUNTS !== 'undefined' && DEMO_ACCOUNTS.walikelas) ? DEMO_ACCOUNTS.walikelas : {
       role: 'walikelas',
-      name: 'Bpk. Hendro, S.Kom.',
+      name: 'Bpk. Hendro, S.E., Ak.',
       nisn: '198402122008011004',
-      roleLabel: 'Wali Kelas XII RPL 1',
+      roleLabel: 'Wali Kelas XII AKL 1',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=250'
     };
   }
@@ -546,7 +546,7 @@ function submitNewAnnouncement(e) {
   if (e) e.preventDefault();
   const title = document.getElementById('ann-title')?.value || 'Pengumuman Baru';
   const category = document.getElementById('ann-category')?.value || 'Informasi Umum';
-  const target = document.getElementById('ann-target')?.value || 'Semua Siswa RPL';
+  const target = document.getElementById('ann-target')?.value || 'Semua Siswa AKL';
   const content = document.getElementById('ann-content')?.value || '';
 
   const container = document.getElementById('announcements-list-container');
@@ -589,40 +589,40 @@ function submitNewAnnouncement(e) {
 const studentChatData = {
   fauzi: {
     name: 'Ahmad Fauzi',
-    sub: 'Siswa XII RPL 1 • Sedang Online di Aplikasi Siswa',
+    sub: 'Siswa XII AKL 1 • Sedang Online di Aplikasi Siswa',
     avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=120',
     messages: [
-      { sender: 'siswa', text: 'Selamat pagi Pak Hendro. Mohon izin bertanya, untuk tugas Modul 8 Laravel 11 bagian migrasi database apakah tabel <code class="bg-slate-100 px-1 py-0.5 rounded text-orange-600 font-mono">students</code> perlu ditambahkan foreign key ke tabel <code class="bg-slate-100 px-1 py-0.5 rounded text-orange-600 font-mono">classes</code> sekarang pak?', time: '08:05 WIB' },
-      { sender: 'guru', text: 'Pagi Ahmad. Betul sekali, silakan gunakan constrained foreign key di migrasi: <br><code class="bg-black/20 text-orange-100 px-1.5 py-0.5 rounded font-mono text-[11px] mt-1 inline-block">$table->foreignId(\'class_id\')->constrained();</code>', time: '08:09 WIB' },
-      { sender: 'siswa', text: 'Siap pak, terima kasih banyak pencerahannya. Untuk ujian CBT nanti jam 09.00 apakah laptop kami wajib terhubung ke WiFi Lab RPL 1 pak?', time: '08:12 WIB' }
+      { sender: 'siswa', text: 'Selamat pagi Pak Hendro. Mohon izin bertanya, untuk tugas Praktikum Akuntansi Perusahaan Dagang bab Jurnal Penyesuaian persediaan, apakah metode ikhtisar laba/rugi yang dicatat pak?', time: '08:05 WIB' },
+      { sender: 'guru', text: 'Pagi Ahmad. Betul sekali, jika pendekatan ikhtisar L/R: debit ikhtisar L/R dan kredit persediaan awal, lalu debit persediaan akhir dan kredit ikhtisar L/R ya.', time: '08:09 WIB' },
+      { sender: 'siswa', text: 'Siap pak, terima kasih banyak pencerahannya. Untuk ujian CBT nanti jam 09.00 apakah laptop kami wajib terhubung ke WiFi Lab Akuntansi 1 pak?', time: '08:12 WIB' }
     ]
   },
   siti: {
     name: 'Siti Nurhaliza',
-    sub: 'Siswa XII RPL 2 • Aktif 15 menit lalu',
+    sub: 'Siswa XII AKL 2 • Aktif 15 menit lalu',
     avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=120',
     messages: [
-      { sender: 'siswa', text: 'Assalamu\'alaikum Pak Hendro, izin melaporkan tugas API endpoint produk sudah selesai saya upload ke GitHub pak.', time: '07:30 WIB' },
-      { sender: 'guru', text: 'Wa\'alaikumsalam Siti. Bagus sekali, pastikan format return JSON sesuai standar ya.', time: '07:38 WIB' },
-      { sender: 'siswa', text: 'Terima kasih pak, REST API Controller saya sudah bisa return JSON dengan status 200 OK.', time: '07:45 WIB' }
+      { sender: 'siswa', text: 'Assalamu\'alaikum Pak Hendro, izin melaporkan file spreadsheet neraca lajur PT Sejahtera Abadi sudah selesai saya upload ke portal eDupu pak.', time: '07:30 WIB' },
+      { sender: 'guru', text: 'Wa\'alaikumsalam Siti. Bagus sekali, pastikan saldo balance dan format laporan keuangan sesuai standar ya.', time: '07:38 WIB' },
+      { sender: 'siswa', text: 'Terima kasih pak, laporan laba rugi dan posisi keuangan sudah balance.', time: '07:45 WIB' }
     ]
   },
   budi: {
     name: 'Budi Santoso',
-    sub: 'Siswa XI RPL 1 • Offline',
+    sub: 'Siswa XI AKL 1 • Offline',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120',
     messages: [
-      { sender: 'siswa', text: 'Pak izin bertanya mengenai jadwal remidi presensi GPS hari Kamis, apakah di ruang Lab Komputer 2 pak?', time: 'Kemarin 14:20 WIB' },
-      { sender: 'guru', text: 'Iya Budi, jam 13.00 di Lab Komputer 2 bersama staf TU.', time: 'Kemarin 14:35 WIB' }
+      { sender: 'siswa', text: 'Pak izin bertanya mengenai jadwal remidi presensi GPS hari Kamis, apakah di ruang Lab Komputer Akuntansi pak?', time: 'Kemarin 14:20 WIB' },
+      { sender: 'guru', text: 'Iya Budi, jam 13.00 di Lab Komputer Akuntansi bersama staf TU.', time: 'Kemarin 14:35 WIB' }
     ]
   },
   rangga: {
     name: 'Rangga Pratama',
-    sub: 'Siswa X PPLG • Offline',
+    sub: 'Siswa X AKL 1 • Offline',
     avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120',
     messages: [
-      { sender: 'siswa', text: 'Pak link materi dasar algoritma pemrograman bab 3 belum bisa dibuka di portal siswa...', time: 'Kemarin 16:10 WIB' },
-      { sender: 'guru', text: 'Halo Rangga, sudah bapak perbarui akses link Google Drive-nya. Silakan dicoba lagi ya.', time: 'Kemarin 16:40 WIB' }
+      { sender: 'siswa', text: 'Pak link materi dasar akuntansi keuangan lembaga bab 3 belum bisa dibuka di portal siswa...', time: 'Kemarin 16:10 WIB' },
+      { sender: 'guru', text: 'Halo Rangga, sudah bapak perbarui akses link materinya. Silakan dicoba lagi ya.', time: 'Kemarin 16:40 WIB' }
     ]
   }
 };
@@ -832,13 +832,13 @@ function printRaportSiswa(nama, nisn, kelas) {
             <td><strong>NISN / NIPD</strong></td>
             <td>: ${nisn || '0058291042'}</td>
             <td><strong>Kelas / Rombel</strong></td>
-            <td>: ${kelas || 'XII RPL 1'}</td>
+            <td>: ${kelas || 'XII AKL 1'}</td>
           </tr>
           <tr>
             <td><strong>Program Keahlian</strong></td>
-            <td>: Teknik Komputer & Informatika</td>
+            <td>: Akuntansi Keuangan Lembaga (AKL)</td>
             <td><strong>Wali Kelas</strong></td>
-            <td>: Bpk. Hendro, S.Kom.</td>
+            <td>: Bpk. Hendro, S.E., Ak.</td>
           </tr>
         </table>
         <table class="data">
@@ -853,11 +853,11 @@ function printRaportSiswa(nama, nisn, kelas) {
             </tr>
           </thead>
           <tbody>
-            <tr><td align="center">1</td><td>Pemrograman Web & Perangkat Bergerak</td><td align="center">75.0</td><td align="center"><strong>92.5</strong></td><td align="center">A</td><td>Sangat menguasai RESTful API Laravel & arsitektur Vue.js.</td></tr>
-            <tr><td align="center">2</td><td>Basis Data Terdistribusi & SQL Server</td><td align="center">75.0</td><td align="center"><strong>89.0</strong></td><td align="center">A</td><td>Terampil optimasi stored procedure & replikasi database.</td></tr>
-            <tr><td align="center">3</td><td>Pemrograman Berorientasi Objek (Java OOP)</td><td align="center">75.0</td><td align="center"><strong>88.0</strong></td><td align="center">A</td><td>Memahami enkapsulasi, polimorfisme, dan GUI framework.</td></tr>
-            <tr><td align="center">4</td><td>Pemodelan Perangkat Lunak & Analisis Sistem</td><td align="center">75.0</td><td align="center"><strong>86.5</strong></td><td align="center">B+</td><td>Mampu merancang UML Diagram & Flowchart sistem akurat.</td></tr>
-            <tr><td align="center">5</td><td>Produk Kreatif & Kewirausahaan (RPL)</td><td align="center">75.0</td><td align="center"><strong>90.0</strong></td><td align="center">A</td><td>Berhasil memproduksi prototipe aplikasi kasir UMKM.</td></tr>
+            <tr><td align="center">1</td><td>Praktikum Akuntansi Perusahaan Jasa & Dagang</td><td align="center">75.0</td><td align="center"><strong>92.5</strong></td><td align="center">A</td><td>Sangat menguasai siklus akuntansi perusahaan dagang dan penutupan buku besar.</td></tr>
+            <tr><td align="center">2</td><td>Komputer Akuntansi (MYOB & Spreadsheet)</td><td align="center">75.0</td><td align="center"><strong>89.0</strong></td><td align="center">A</td><td>Terampil mengoperasikan software MYOB Accounting v19 & rekonsiliasi bank.</td></tr>
+            <tr><td align="center">3</td><td>Praktikum Akuntansi Lembaga / Instansi Pemerintah</td><td align="center">75.0</td><td align="center"><strong>88.0</strong></td><td align="center">A</td><td>Memahami sistem akuntansi keuangan daerah dan jurnal standar SKPD.</td></tr>
+            <tr><td align="center">4</td><td>Administrasi Pajak & SPT Elektronik</td><td align="center">75.0</td><td align="center"><strong>86.5</strong></td><td align="center">B+</td><td>Mampu menghitung PPh Pasal 21 dan pengisian e-Faktur/e-SPT secara akurat.</td></tr>
+            <tr><td align="center">5</td><td>Produk Kreatif & Kewirausahaan (AKL)</td><td align="center">75.0</td><td align="center"><strong>90.0</strong></td><td align="center">A</td><td>Berhasil memproduksi proposal bisnis jasa pembukuan UMKM dan analisis laba.</td></tr>
           </tbody>
         </table>
         <div class="ttd-wrap">
@@ -866,8 +866,8 @@ function printRaportSiswa(nama, nisn, kelas) {
             <p>( ..................................................... )</p>
           </div>
           <div class="ttd-box">
-            <p>Indonesia, 05 November 2026<br>Wali Kelas XII RPL 1</p><br><br><br>
-            <p><strong>Bpk. Hendro, S.Kom.</strong><br>NIP. 198402122008011004</p>
+            <p>Indonesia, 05 November 2026<br>Wali Kelas XII AKL 1</p><br><br><br>
+            <p><strong>Bpk. Hendro, S.E., Ak.</strong><br>NIP. 198402122008011004</p>
           </div>
         </div>
       </body>
